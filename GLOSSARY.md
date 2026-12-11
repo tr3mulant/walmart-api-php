@@ -26,8 +26,12 @@ _Avoid_: partner ID (that was the Supplier API's identifier)
 
 ## Markets
 
+**Market**:
+The Walmart marketplace a call targets (US, Canada, Mexico), fixed per seller connection.
+_Avoid_: country, region
+
 **Global API**:
-Walmart's unified Marketplace API for Canada, Mexico and Chile, selected by a market header and authenticated with App Store OAuth.
+Walmart's unified Marketplace API for Canada, Mexico and Chile, selected by a market header and authenticated with an OAuth access token. Outside the US it accepts only app-level client credentials, not App Store OAuth.
 _Avoid_: international API
 
 **Legacy CA API**:
