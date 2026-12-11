@@ -1,0 +1,4 @@
+45a46,48
+>         // JSON only (Global APIs are JSON only; XML support dropped): drop application/xml where JSON is declared.
+>         if (isset($op['requestBody']['content']['application/json'])) unset($op['requestBody']['content']['application/xml']);
+>         foreach ($op['responses'] ?? [] as $code => $r) if (isset($r['content']['application/json'])) unset($op['responses'][$code]['content']['application/xml']);
